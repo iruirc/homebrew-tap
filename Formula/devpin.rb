@@ -1,8 +1,8 @@
 class Devpin < Formula
   desc "One place per repository for the device every Apple build goes to"
   homepage "https://github.com/iruirc/devpin"
-  url "https://github.com/iruirc/devpin/archive/refs/tags/v1.2.0.tar.gz"
-  sha256 "8d430c4d337fa0c709d8580c4db16cf85275805c7973a15fe5f5c632c571aa60"
+  url "https://github.com/iruirc/devpin/archive/refs/tags/v1.2.1.tar.gz"
+  sha256 "0202414079ca15fc6fdd2e26b3390c2e5c4495f8c63c6627ea9b6d333113849f"
   license "MIT"
 
   depends_on :macos
